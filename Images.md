@@ -1,5 +1,6 @@
     base_url: http://image.tmdb.org/t/p/
-    secure_base_url: https://image.tmdb.org/t/p/
+    
+    example url: "http://image.tmdb.org/t/p/w154#{@movie.poster_path}"
 
     backdrop_sizes:
       w300,
