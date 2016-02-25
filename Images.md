@@ -1,3 +1,5 @@
+#  The following are the available image sizes from TMDb:
+    
     base_url: http://image.tmdb.org/t/p/
     
     example url: "http://image.tmdb.org/t/p/w154#{@movie.poster_path}"
