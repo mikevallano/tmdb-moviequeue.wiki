@@ -4,4 +4,4 @@ This wiki provides a high-level overview the different bits of functionality, bo
 
 Have a look around and enjoy using the site.
 
-Here is the current working version on heroku: https://rocky-headland-81947.herokuapp.com/
+Or check out the site in all its glory: [Flicks On Lists](http://www.flicksonlists.com/).
